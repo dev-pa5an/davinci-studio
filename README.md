@@ -45,7 +45,7 @@ Requires Python 3.10+ and a model served through LiteLLM that supports **image i
 project is configured for the Lehmus OpenAI-compatible endpoint, see `painter/models.py`).
 
 ```bash
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                   # then put your key in it: LEHMUS_API_KEY=...
 

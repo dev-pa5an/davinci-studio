@@ -202,10 +202,6 @@ from state plus the injected image.
 * **Subject-agnostic.** No prompt or tool is specific to one subject.
 * **Trade-off: vector shapes, not freehand pixels.** The pictures have a flat-illustration look. Photorealism or
   fine texture is out of reach with this tool set, and the Critic is told not to ask for it.
-* **Dependency pins.** `Pillow` and `python-dotenv` are the versions used for development and testing.
-  `google-adk==1.37.0`, `litellm==1.110.4` and `streamlit==1.67.0` are released versions, but the development
-  sandbox had no network for pip, so **those three could not be install-tested**. After your first successful run,
-  `pip freeze > requirements.lock.txt` records the exact working set.
 
 ---
 
